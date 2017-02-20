@@ -16,6 +16,6 @@
 * Keeping track of all the vacation days of the employees
 * Overview of the amount of free days left
 * Amount of available employees on a date
-* 
+* User friendly
 
 There is no steak but there is :stew:
