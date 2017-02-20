@@ -25,4 +25,5 @@ We are using Spring MVC as one of the main building blocks of our application. T
 * User friendly.
 
 **Solutions**
+
 Planning vacation days will be very easy. As an employee you will be able to login and request your vacation days much easier compared to the old fashioned way. Managers will be able to keep track of all the incoming requests in an instant. Compared to using spreadsheets for example, employees don't have the possibility to easily see how many free days they have left. Our application provides a function to easily see how many free days every employee has left. It is also possible to see the amount of available employees on a specific date. And of course, our application will be user friendly so that everyone from anywhere can use our application with the love it deserves.
