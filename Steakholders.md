@@ -11,11 +11,11 @@
 * Fontys Hogeschool ICT
 
 ### Concerns of the stakeholders:
-* Planning the vacation days
-* Requesting a day off
-* Keeping track of all the vacation days of the employees
-* Overview of the amount of free days left
-* Amount of available employees on a date
-* User friendly
+* Planning the vacation days, specific for employees.
+* Requesting a day off, specific for employees.
+* Keeping track of all the vacation days of the employees, specific for management.
+* Overview of the amount of free days left, specific for employees.
+* Amount of available employees on a date, specific for management.
+* User friendly, specific for employees.
 
 There is no steak but there is :stew:
