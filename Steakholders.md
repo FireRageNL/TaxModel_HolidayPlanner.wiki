@@ -1,0 +1,1 @@
+There is no steak but there is :stew:
