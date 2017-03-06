@@ -1,6 +1,6 @@
 ### Architecture Diagram
 
-![Architectuur Diagram](https://s24.postimg.org/3mw6ha4kl/Diagram.png)
+![Architectuur Diagram](https://s17.postimg.org/o9zvemuxr/Diagram.png)
 
 All of our clients are web based and they communicate with the API. The same API has back and forward communication with our MySQL database. API calls return JSON objects that can be used to display data in the frontend of our application. For more information about our API visit our API documentation.
 
