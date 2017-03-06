@@ -1,1 +1,1 @@
-The flowcharts will be shown here.
+![An image of the flowchart of the first sprint](http://imgur.com/E1bAeWX)
