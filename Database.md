@@ -12,6 +12,6 @@ But what about his vacation requests? Does Peter has to be approved by both mana
 
 Employees can submit their proposed days off. Managers (users with approval rights) can review these requests and either accept or decline them. When a managers approves a certain request the request will be added to the **ApprovedRequests** entity. This can come in handy when you want to look up who was not working on a certain date.
 
-The **WorkDays** entity is responsible for all the (not surprising) work days. Every row in that entity has flags like isSpecialDay (example: Wedding day), isMandatoryFree (example: Christmas) etc.
+The **WorkDays** entity is responsible for all the (not surprising) work days. Every row in that entity contains flags like isSpecialDay (example: Wedding day), isMandatoryFree (example: Christmas) etc.
 
 The HolidayPlanner application will support multiple languages. These languages can be manually added and maintained in the **Translations** entity. Therefore multiple people around the world can use our application. 
