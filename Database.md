@@ -10,6 +10,6 @@ But what about his vacation requests? Does Peter has to be approved by both mana
 
 ***
 
-Employees can submit their proposed days off. Managers can review these requests and either accept or decline them. Special days are days when all employees are mandatory free.
+Employees can submit their proposed days off. Managers (users with approval rights) can review these requests and either accept or decline them. Special days are days when all employees are mandatory free.
 
 The HolidayPlanner application will support multiple languages. These languages can be manually added and maintained. Therefore multiple people around the world can use our application. 
