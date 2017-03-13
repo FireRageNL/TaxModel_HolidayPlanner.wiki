@@ -17,5 +17,3 @@ Thre are a couple of concerns that  te stakeholders have egarding this project. 
 * Overview of the amount of free days left, specific for employees.
 * Amount of available employees on a date, specific for management.
 * User friendly, specific for employees.
-
-There is no steak but there is :stew:
