@@ -20,6 +20,6 @@ Peter logs in and lands on the portal where he can decide what to do. Peter want
 
 John is a manager and has the rights to approve or deny requests of his employees. When John logs in he can see the pending requests of his employees by clicking on the 'Request Management' page. Here he sees all the pending requests and he can approve or deny those requests. John can also add a comment to give a certain employee more insight why his request is approved or denied. 
 
-Besides approving or denying requests, a manager can also make requests of his own. These requests can only be approved or denied by the big boss itself. 
+Besides approving or denying requests, a manager can also make requests of his own. These requests can only be approved or denied by the big boss himself. 
 
 The big boss can also add requests but those don't need to be approved or denied. The requests filled in by the boss are automatically approved so his employees can see which days he is off work and therefore won't be available.
