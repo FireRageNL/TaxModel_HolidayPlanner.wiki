@@ -18,7 +18,7 @@ Peter logs in and lands on the portal where he can decide what to do. Peter want
 
 **Scenario (leave approver):**
 
-John is a manager and has the rights to approve or deny requests of his employees. When John logs in he can see the pending requests of his employee by clicking on the Request Management page. Here he sees all the pending requests and he can approve or deny these requests. John can also add a comment to give a certain employee more insight why his request is approved or denied. 
+John is a manager and has the rights to approve or deny requests of his employees. When John logs in he can see the pending requests of his employees by clicking on the 'Request Management' page. Here he sees all the pending requests and he can approve or deny those requests. John can also add a comment to give a certain employee more insight why his request is approved or denied. 
 
 Besides approving or denying requests, a manager can also make requests of his own. These requests can only be approved or denied by the big boss itself. 
 
