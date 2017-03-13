@@ -12,3 +12,4 @@ A manager is able to request for days off as well and his boss will approve or d
 Peter logs in and lands on the portal where he can decide what to do. Peter wants to check his pending requests and their status by going to the overview page. He sees that two of his requests are approved and one is denied. Peter now needs to request another week off so he can still go on vacation with his family. He goes to the page where he can enter a new request for a specific date.
 
 ### Manager & Boss (leave approver)
+![An image of the flowchart of the first sprint](http://i.imgur.com/7OfVvru.png)
