@@ -4,9 +4,7 @@
 
 Users and employees are completely the same, but in programming terms we call them users. The users table will contain various information about all the employees, such as first name, last name and email address. Users can be assigned to one or more groups. 
 
-***
-
-For example Peter is a developer but at the same time also part of the business team. So Peter needs to be part of the developers team as well as the business team. But what about his vacation approval? Does Peter has to be approved by both management teams? Yes. Both of the team managers needs to approve Peter's request because this will come in handy if the company grows bigger and the communication will be more difficult.
+Example: Peter is a developer but at the same time also part of the business team. So Peter needs to be part of the developers team as well as the business team. But what about his vacation approval? Does Peter has to be approved by both management teams? Yes. Both of the team managers needs to approve Peter's request because this will come in handy if the company grows bigger and the communication will be more difficult.
 
 ***
 
