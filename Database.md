@@ -2,7 +2,7 @@
 
 ![Entity-Relationship Diagram](http://i.imgur.com/9ddCl0z.png)
 
-Users and employees are completely the same, but in programming terms we call them users. The users table will contain various information about all the employees, such as first name, last name and email address. Users can be assigned to one or more groups. 
+Users and employees are completely the same, but in programming terms we call them users. The **users** entity will contain various information about all the employees, such as first name, last name and email address. Users can be assigned to one or more groups. 
 
 **Example:** Peter is a developer but at the same time also part of the business team. This means Peter needs to be part of the developers team as well as the business team. 
 
@@ -10,6 +10,8 @@ But what about his vacation requests? Does Peter has to be approved by both mana
 
 ***
 
-Employees can submit their proposed days off. Managers (users with approval rights) can review these requests and either accept or decline them. Special days are days when all employees are mandatory free.
+Employees can submit their proposed days off. Managers (users with approval rights) can review these requests and either accept or decline them. When a managers approves a certain request the request will be added to the **ApprovedRequests** entity. This can come in handy when you want to look up who was not working on a certain date.
 
-The HolidayPlanner application will support multiple languages. These languages can be manually added and maintained. Therefore multiple people around the world can use our application. 
+The **WorkDays** entity is responsible for all the (not surprising) work days. Every row in that entity has flags like isSpecialDay (example: Wedding day), isMandatoryFree (example: Christmas) etc.
+
+The HolidayPlanner application will support multiple languages. These languages can be manually added and maintained in the **Translations** entity. Therefore multiple people around the world can use our application. 
