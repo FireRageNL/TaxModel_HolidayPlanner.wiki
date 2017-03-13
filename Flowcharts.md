@@ -2,6 +2,6 @@ For the first sprint we planned to implement the functionality to login. When an
 
 ###  User (leave requestor)
 
-![An image of the flowchart of the first sprint](http://i.imgur.com/E1bAeWX.png)
+![An image of the flowchart of the first sprint](http://i.imgur.com/ANinxUl.png)
 
 ### Manager (leave approver)
